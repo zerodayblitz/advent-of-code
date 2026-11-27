@@ -1,0 +1,17 @@
+# AoC personal puzzle inputs - never commit
+input*
+*.in
+
+# AoC puzzle text and examples - never commit
+puzzle*
+example*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
