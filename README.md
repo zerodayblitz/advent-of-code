@@ -6,7 +6,7 @@ My solutions to every [Advent of Code](https://adventofcode.com) puzzle I've eve
 
 | Year | Stars | Languages |
 |------|-------|-----------|
-| 2026 | 0/24  | -         |
+| 2026 | 2/24  | Python    |
 | 2025 | 0/24  | -         |
 | 2024 | 0/50  | -         |
 | 2023 | 0/50  | -         |
@@ -19,4 +19,4 @@ My solutions to every [Advent of Code](https://adventofcode.com) puzzle I've eve
 | 2016 | 0/50  | -         |
 | 2015 | 0/50  | -         |
 
-**Total: 0/548 stars (0.0%)**
+**Total: 2/548 stars (0.0.004%)**
